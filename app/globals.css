@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #080808;
+  --bg-secondary: #151515;
+  --bg-card: #151515;
+  --accent-purple: #a34dff;
+  --accent-violet: #7b2cbf;
+  --border-subtle: #292929;
+  --text-primary: #ffffff;
+  --text-secondary: #999999;
+}
+
+@theme inline {
+  --color-background: var(--bg-main);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-heading);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0a;
+}
+
+/* Main page headings use /assets/fonts/HMAlphaMono-Medium.woff2 */
+.wallet-heading {
+  font-family: var(--font-heading), var(--font-geist-mono), monospace;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.wallet-subtitle {
+  color: #a1a1aa;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .wallet-subtitle {
+    font-size: 0.875rem;
+  }
+}
+
+/* Custom purple scrollbar matching reference cards */
+.wallet-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.wallet-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+}
+
+.wallet-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8b5cf6 0%, #5b21b6 100%);
+  border-radius: 9999px;
+}
+
+.wallet-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #a78bfa 0%, #6d28d9 100%);
+}
+
+/* Glassmorphism & premium card surface */
+.wallet-card {
+  background: linear-gradient(180deg, rgba(23, 21, 33, 0.92) 0%, rgba(17, 16, 25, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+}
+
+.wallet-inner-panel {
+  background: rgba(17, 16, 25, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.wallet-purple-btn {
+  background: linear-gradient(135deg, #a34dff 0%, #7b2cbf 100%);
+  box-shadow: 0 8px 24px rgba(163, 77, 255, 0.35);
+}
+
+.wallet-purple-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b56aff 0%, #8a3ad4 100%);
+  box-shadow: 0 10px 28px rgba(163, 77, 255, 0.48);
+}
+
+.wallet-purple-gradient-text {
+  background: linear-gradient(90deg, #a34dff 0%, #c084fc 50%, #7b2cbf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wallet-ambient-glow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(163, 77, 255, 0.18), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 0% 100%, rgba(123, 44, 191, 0.16), transparent 50%),
+    radial-gradient(ellipse 45% 40% at 100% 100%, rgba(163, 77, 255, 0.12), transparent 50%);
+}
