@@ -52,7 +52,7 @@ export default function RecoveryPage() {
           <div className="lg:col-span-8 space-y-5">
             <div className="space-y-2">
               <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
-                WALLET RECOVERY{" "}
+                LEDGER RECOVERY{" "}
                 <span className="wallet-purple-gradient-text">
                   STRUCTURE DEMO
                 </span>

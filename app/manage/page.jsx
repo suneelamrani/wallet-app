@@ -19,7 +19,7 @@ export default function ManageWalletPage() {
         <div className="text-center space-y-2">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
             MANAGE{" "}
-            <span className="wallet-purple-gradient-text">YOUR WALLET</span>
+            <span className="wallet-purple-gradient-text">YOUR LEDGER</span>
           </h1>
           <p className="wallet-subtitle mx-auto max-w-lg">
             Companion overview for the selected device profile. Live balances,

@@ -25,7 +25,7 @@ export default function RestoreWalletPage() {
             <div className="space-y-2">
               <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
                 RESTORE{" "}
-                <span className="wallet-purple-gradient-text">YOUR WALLET</span>
+                <span className="wallet-purple-gradient-text">YOUR LEDGER</span>
               </h1>
               <p className="wallet-subtitle">
                 This page explains how restoration is supposed to work. It does

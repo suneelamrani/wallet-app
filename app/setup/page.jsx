@@ -26,7 +26,7 @@ export default function SetupWalletPage() {
         <div className="text-center space-y-2">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
             SETUP{" "}
-            <span className="wallet-purple-gradient-text">NEW WALLET</span>
+            <span className="wallet-purple-gradient-text">NEW LEDGER</span>
           </h1>
           <p className="wallet-subtitle mx-auto max-w-lg">
             Actual wallet creation must be performed through verified

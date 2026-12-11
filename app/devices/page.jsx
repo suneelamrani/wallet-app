@@ -20,7 +20,7 @@ export default function DevicesPage() {
     <PageContainer backHref="/" maxWidth="max-w-[1600px]" className="px-2 sm:px-6 lg:px-10">
       <div className="w-full space-y-6 py-2">
         <h1 className="wallet-heading text-center text-2xl sm:text-3xl text-white">
-          WHAT&apos;S YOUR WALLET?
+          WHAT&apos;S YOUR LEDGER?
         </h1>
 
         <div className="grid w-full grid-cols-2 gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 items-stretch">

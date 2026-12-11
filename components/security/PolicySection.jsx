@@ -3,7 +3,7 @@
 const SECTIONS = [
   {
     title: "Introductory notice",
-    body: "This page demonstrates how a Wallet Protection Policy screen can be presented in the companion UI. It is sample interface copy for layout and navigation only.",
+    body: "This page demonstrates how a Ledger Protection Policy screen can be presented in the companion UI. It is sample interface copy for layout and navigation only.",
   },
   {
     title: "Coverage information (demonstration)",

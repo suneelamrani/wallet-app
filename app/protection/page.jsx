@@ -25,7 +25,7 @@ export default function ProtectionPage() {
   const handleNext = () => {
     if (!policyAccepted) {
       toast.error(
-        "Please acknowledge the demonstration Wallet Protection Policy before continuing."
+        "Please acknowledge the demonstration Ledger Protection Policy before continuing."
       );
       return;
     }
@@ -40,7 +40,7 @@ export default function ProtectionPage() {
             Demonstration policy
           </span>
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
-            WALLET{" "}
+            LEDGER{" "}
             <span className="wallet-purple-gradient-text">
               PROTECTION POLICY
             </span>

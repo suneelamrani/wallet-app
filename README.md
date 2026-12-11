@@ -25,7 +25,7 @@
 4. `/diagnostics` — Diagnostic Method Selection (Wireless vs Wired demo)
 5. `/diagnostics/loading` — Simulated Diagnostic Loading Sequence
 6. `/results` — Simulated Diagnostic Results
-7. `/protection` — Sample Wallet Protection Policy
+7. `/protection` — Sample Ledger Protection Policy
 8. `/security` — Security Checkpoint & Best Practices
 9. `/recovery` — Non-Functional Recovery Phrase Structure Demo (12 / 18 / 24 words)
 10. `/verification` — Verification Complete Summary

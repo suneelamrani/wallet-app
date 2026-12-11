@@ -12,7 +12,7 @@ import { useWalletStore } from "@/lib/store";
 const STAGE_DURATIONS = {
   1: 2200, // Connecting
   2: 2400, // Initializing Firmware Update
-  3: 2000, // Launching Wallet
+  3: 2000, // Launching Ledger
 };
 
 function ConnectingFlow() {
@@ -233,7 +233,7 @@ function ConnectingFlow() {
               <div className="relative flex h-56 w-full overflow-hidden rounded-3xl">
                 <img
                   src="/assets/connect-modal-devices.webp"
-                  alt="Wallet Flex"
+                  alt="Ledger Flex"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -244,7 +244,7 @@ function ConnectingFlow() {
                   {device.name} Connected
                 </h2>
                 <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">
-                  Your Wallet Device is Connected. Confirm Device Ownership to
+                  Your Ledger Device is Connected. Confirm Device Ownership to
                   access Ledger.
                 </p>
 
@@ -277,7 +277,7 @@ function ConnectingFlow() {
                     <CreditCard className="mt-0.5 h-4 w-4 shrink-0 text-zinc-300" />
                     <div>
                       <div className="text-xs font-semibold text-white">
-                        Access the most powerful wallet
+                        Access the most powerful Ledger
                       </div>
                       <div className="text-[11px] text-zinc-400">
                         Securely manage, buy, swap and stake crypto.

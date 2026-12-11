@@ -25,7 +25,7 @@ export default function WelcomeScreen() {
 
   const handleStart = () => {
     setHasStarted(true);
-    router.push("/devices");
+    router.push("/services");
   };
 
   // Synchronized 3-step video playback & 5-second step timing:

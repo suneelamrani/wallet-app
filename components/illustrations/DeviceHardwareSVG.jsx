@@ -68,7 +68,7 @@ export default function DeviceHardwareSVG({ deviceId, className = "h-44 w-28" })
             <rect x="52" y="46" width="38" height="114" rx="12" fill="url(#metalSilver)" stroke="#A1A1AA" strokeWidth="1.8" />
             <circle cx="71" cy="140" r="10" fill="#09090B" stroke="#D4D4D8" strokeWidth="2.5" />
             <text x="71" y="95" textAnchor="middle" fill="#3F3F46" fontSize="8" fontWeight="800" transform="rotate(-90 71 95)">
-              WALLET
+              LEDGER
             </text>
           </g>
           <defs>
@@ -94,7 +94,7 @@ export default function DeviceHardwareSVG({ deviceId, className = "h-44 w-28" })
             <rect x="50" y="48" width="40" height="114" rx="14" fill="url(#metalGun)" stroke="#71717A" strokeWidth="1.8" />
             <circle cx="70" cy="142" r="9.5" fill="#18181B" stroke="#A1A1AA" strokeWidth="2.5" />
             <text x="70" y="96" textAnchor="middle" fill="#D4D4D8" fontSize="8" fontWeight="700" transform="rotate(-90 70 96)">
-              WALLET
+              LEDGER
             </text>
           </g>
           <defs>
@@ -120,7 +120,7 @@ export default function DeviceHardwareSVG({ deviceId, className = "h-44 w-28" })
             <rect x="50" y="48" width="40" height="114" rx="14" fill="url(#metalTit)" stroke="#A1A1AA" strokeWidth="1.8" />
             <circle cx="70" cy="142" r="10" fill="#18181B" stroke="#E4E4E7" strokeWidth="2.5" />
             <text x="70" y="96" textAnchor="middle" fill="#27272A" fontSize="8" fontWeight="800" transform="rotate(-90 70 96)">
-              WALLET
+              LEDGER
             </text>
           </g>
           <defs>

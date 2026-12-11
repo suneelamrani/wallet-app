@@ -33,12 +33,12 @@ export default function ServicesPage() {
   };
 
   return (
-    <PageContainer backHref="/security-check" maxWidth="max-w-[1600px]" glow>
+    <PageContainer backHref="/" maxWidth="max-w-[1600px]" glow>
       <div className="p-6 sm:p-10 space-y-8">
         <div className="text-center space-y-2">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
             SELECT A{" "}
-            <span className="wallet-purple-gradient-text">WALLET SERVICE</span>
+            <span className="wallet-purple-gradient-text">LEDGER SERVICE</span>
           </h1>
           <p className="wallet-subtitle mx-auto max-w-lg">
             Choose a companion service. Each path is a frontend demonstration
