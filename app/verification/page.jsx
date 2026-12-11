@@ -25,7 +25,7 @@ export default function VerificationPage() {
   };
 
   return (
-    <PageContainer backHref="/recovery" maxWidth="max-w-3xl" glow>
+    <PageContainer backHref="/recovery" maxWidth="max-w-[1600px]" glow>
       <div className="wallet-card relative overflow-hidden rounded-2xl p-6 sm:p-10 text-center space-y-6">
         <div
           aria-hidden="true"
@@ -54,7 +54,7 @@ export default function VerificationPage() {
           </h1>
 
           <p className="wallet-subtitle mx-auto max-w-lg">
-            You have completed the Wallet App interactive interface walkthrough.
+            You have completed the Ledger interactive interface walkthrough.
             All steps shown are non-sensitive UI demonstrations ready for
             future authorized hardware integrations.
           </p>

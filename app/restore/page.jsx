@@ -10,7 +10,7 @@ export default function RestoreWalletPage() {
   const router = useRouter();
 
   return (
-    <PageContainer backHref="/services" maxWidth="max-w-4xl" glow>
+    <PageContainer backHref="/services" maxWidth="max-w-[1000px]" glow>
       <div className="wallet-card rounded-2xl border border-[#292929] bg-[#151515] p-6 sm:p-10">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
           <div className="lg:col-span-5 flex flex-col items-center rounded-2xl border border-[#292929] bg-[#111111] p-6 text-center space-y-4">

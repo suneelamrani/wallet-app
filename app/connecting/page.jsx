@@ -61,7 +61,7 @@ function ConnectingFlow() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-hidden bg-[#0a0a0a] text-white">
       {/* Top Bar matching reference screenshots: centered Logo + top-right Back pill */}
-      <header className="relative z-20 mx-auto flex h-18 w-full max-w-7xl items-center justify-between px-4 sm:px-8">
+      <header className="relative z-20 mx-auto flex h-18 w-full max-w-[1600px] items-center justify-between px-4 sm:px-8">
         <div className="min-w-[80px]" aria-hidden="true" />
 
         <Logo size="md" showTag={false} href="/" />
@@ -151,7 +151,7 @@ function ConnectingFlow() {
               >
                 {stage === 1 && `Connecting your ${device.name}`}
                 {stage === 2 && "Initializing Firmware Update..."}
-                {stage >= 3 && "Launching Wallet App..."}
+                {stage >= 3 && "Launching Ledger..."}
               </motion.h1>
             </AnimatePresence>
 
@@ -206,7 +206,7 @@ function ConnectingFlow() {
                   />
                 </div>
                 <p className="text-lg text-zinc-400">
-                  Launching Wallet App...
+                  Launching Ledger...
                 </p>
               </div>
             )}
@@ -245,7 +245,7 @@ function ConnectingFlow() {
                 </h2>
                 <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">
                   Your Wallet Device is Connected. Confirm Device Ownership to
-                  access Wallet App.
+                  access Ledger.
                 </p>
 
                 <div className="mt-5 space-y-4">

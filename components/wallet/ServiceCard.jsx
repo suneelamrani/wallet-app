@@ -25,11 +25,7 @@ export default function ServiceCard({
           onSelect?.();
         }
       }}
-      className={`group relative flex h-full flex-col items-center justify-between rounded-xl border p-5 text-center transition-all duration-300 cursor-pointer select-none ${
-        isSelected
-          ? "border-[#A34DFF]/70 bg-[#1a1424]"
-          : "border-[#292929] bg-[#151515] hover:border-[#A34DFF]/50 hover:bg-[#1a1a1a]"
-      }`}
+      className={`group relative flex h-full flex-col items-center justify-between rounded-xl border p-5 text-center transition-all duration-300 cursor-pointer select-none border-[#292929] bg-[#151515] hover:border-[#A34DFF]/50 hover:bg-[#1a1a1a]`}
     >
       {badge && (
         <span className="absolute right-3 top-3 rounded-full border border-violet-500/35 bg-violet-500/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-violet-300">

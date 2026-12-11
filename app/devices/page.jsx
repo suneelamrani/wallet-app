@@ -17,7 +17,7 @@ export default function DevicesPage() {
   };
 
   return (
-    <PageContainer backHref="/" maxWidth="max-w-full" className="px-2 sm:px-6 lg:px-10">
+    <PageContainer backHref="/" maxWidth="max-w-[1600px]" className="px-2 sm:px-6 lg:px-10">
       <div className="w-full space-y-6 py-2">
         <h1 className="wallet-heading text-center text-2xl sm:text-3xl text-white">
           WHAT&apos;S YOUR WALLET?

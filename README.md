@@ -1,6 +1,6 @@
-# Wallet App — Frontend Companion UI
+# Ledger — Frontend Companion UI
 
-**Wallet App** is a Next.js App Router frontend demonstration recreating a dark-themed hardware wallet companion workflow with purple/violet accents, isometric vector illustrations, smooth Framer Motion transitions, and non-sensitive local demo state persistence.
+**Ledger** is a Next.js App Router frontend demonstration recreating a dark-themed hardware wallet companion workflow with purple/violet accents, isometric vector illustrations, smooth Framer Motion transitions, and non-sensitive local demo state persistence.
 
 > **Important Security & Demo Notice:**  
 > This repository is a **frontend UI demonstration only**.  

@@ -24,11 +24,7 @@ export default function DiagnosticCard({
           onSelect?.(method.id);
         }
       }}
-      className={`group flex flex-col items-center justify-between rounded-xl border p-6 sm:p-8 text-center transition-all duration-300 cursor-pointer ${
-        isSelected
-          ? "border-[#A34DFF]/70 bg-[#1a1424] shadow-[0_0_32px_rgba(163,77,255,0.24)]"
-          : "border-[#292929] bg-[#151515] hover:border-[#A34DFF]/45 hover:bg-[#1a1a1a]"
-      }`}
+      className={`group flex flex-col items-center justify-between rounded-xl border p-6 sm:p-8 text-center transition-all duration-300 cursor-pointer border-[#292929] bg-[#151515] hover:border-[#A34DFF]/45 hover:bg-[#1a1a1a] `}
     >
       <div className="mb-5 flex h-32 items-center justify-center transition-transform duration-300 group-hover:scale-105">
         {illustration}
@@ -47,7 +43,6 @@ export default function DiagnosticCard({
       </p>
 
       <PrimaryButton
-        variant={isSelected ? "purple" : "outline"}
         size="md"
         className="w-full sm:w-auto min-w-[175px] text-xs font-semibold"
         onClick={(e) => {

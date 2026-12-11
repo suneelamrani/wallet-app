@@ -22,9 +22,9 @@ const hmAlphaMono = localFont({
 });
 
 export const metadata = {
-  title: "Wallet App — Hardware Companion UI",
+  title: "Ledger — Hardware Companion UI",
   description:
-    "Wallet App interactive frontend companion interface for hardware wallet management, simulated diagnostics, security education, and structure previews.",
+    "Ledger interactive frontend companion interface for hardware wallet management, simulated diagnostics, security education, and structure previews.",
 };
 
 export default function RootLayout({ children }) {

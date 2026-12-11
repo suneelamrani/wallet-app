@@ -7,7 +7,7 @@ export default function PageContainer({
   children,
   showBack = true,
   backHref = null,
-  maxWidth = "max-w-6xl",
+  maxWidth = "max-w-[1600px]",
   className = "",
   glow = false,
 }) {

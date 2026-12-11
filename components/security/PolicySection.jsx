@@ -26,12 +26,6 @@ const SECTIONS = [
 export default function PolicySection() {
   return (
     <div className="max-h-[340px] overflow-y-auto pr-3 wallet-scrollbar space-y-5 text-sm leading-relaxed text-zinc-300">
-      <div className="rounded-xl border border-amber-500/25 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">
-        <strong>Demonstration content:</strong> The following policy text is
-        unlabeled sample UI. It is not an active protection plan and does not
-        describe verified insurance coverage.
-      </div>
-
       {SECTIONS.map((section) => (
         <section key={section.title} className="space-y-2">
           <h3 className="text-base font-semibold text-white">{section.title}</h3>

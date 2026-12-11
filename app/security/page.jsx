@@ -31,7 +31,7 @@ export default function SecurityPage() {
   };
 
   return (
-    <PageContainer backHref={backHref} maxWidth="max-w-3xl" glow>
+    <PageContainer backHref={backHref} maxWidth="max-w-[800px]" glow>
       <div className="wallet-card rounded-2xl border border-[#292929] bg-[#151515] p-6 sm:p-10 space-y-6">
         <div className="text-center space-y-2">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">

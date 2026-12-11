@@ -91,12 +91,10 @@ body {
 
 .wallet-purple-btn {
   background: linear-gradient(135deg, #a34dff 0%, #7b2cbf 100%);
-  box-shadow: 0 8px 24px rgba(163, 77, 255, 0.35);
 }
 
 .wallet-purple-btn:hover:not(:disabled) {
   background: linear-gradient(135deg, #b56aff 0%, #8a3ad4 100%);
-  box-shadow: 0 10px 28px rgba(163, 77, 255, 0.48);
 }
 
 .wallet-purple-gradient-text {

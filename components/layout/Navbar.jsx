@@ -17,7 +17,7 @@ export default function Navbar({ showBack = true, backHref = null }) {
 
   return (
     <header className="relative z-40 w-full">
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-8">
+      <div className="mx-auto flex h-18 w-full max-w-[1600px] items-center justify-between px-4 sm:px-8">
         {/* Left: Previous button */}
         <div className="flex min-w-[110px] items-center">
           {showBack && (
@@ -32,7 +32,7 @@ export default function Navbar({ showBack = true, backHref = null }) {
           )}
         </div>
 
-        {/* Center: Wallet Brand Logo */}
+        {/* Center: Ledger Brand Logo */}
         <div className="flex items-center justify-center">
           <Logo size="md" showTag={false} href="/" />
         </div>

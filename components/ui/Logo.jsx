@@ -15,7 +15,7 @@ export default function Logo({ size = "md", showTag = false, href = "/" }) {
     <Link
       href={href}
       className="inline-flex items-center gap-2.5 group focus:outline-none"
-      aria-label="Wallet App Home"
+      aria-label="Ledger Home"
     >
       <svg
         width={iconSize}
@@ -50,17 +50,17 @@ export default function Logo({ size = "md", showTag = false, href = "/" }) {
           strokeWidth="2.4"
           strokeLinecap="round"
         />
-        {/* Crisp geometric W mark for Wallet App */}
+        {/* Crisp geometric Ledger mark */}
         <path
           d="M10.5 12.5L13.8 23.5L18 15.2L22.2 23.5L25.5 12.5"
-          stroke="url(#walletLogoGrad)"
+          stroke="url(#ledgerLogoGrad)"
           strokeWidth="2.3"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <defs>
           <linearGradient
-            id="walletLogoGrad"
+            id="ledgerLogoGrad"
             x1="10.5"
             y1="12.5"
             x2="25.5"
@@ -75,7 +75,7 @@ export default function Logo({ size = "md", showTag = false, href = "/" }) {
 
       <div className="flex items-center gap-2">
         <span className={`font-semibold text-white uppercase ${textClass}`}>
-          WALLET
+          LEDGER
         </span>
         {showTag && (
           <span className="hidden sm:inline-flex items-center rounded-full border border-violet-500/35 bg-violet-500/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-violet-300">

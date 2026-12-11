@@ -137,7 +137,7 @@ export default function SecurityCheckPage() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-hidden bg-[#0a0a0a] text-white">
       <header className="relative z-20 w-full bg-transparent">
-        <div className="mx-auto flex h-18 w-full max-w-full items-center justify-between px-4 sm:px-6 lg:px-10">
+        <div className="mx-auto flex h-18 w-full max-w-[1600px] items-center justify-between px-4 sm:px-6 lg:px-10">
           <div className="flex min-w-[110px] items-center">
             <button
               type="button"
@@ -158,7 +158,7 @@ export default function SecurityCheckPage() {
       </header>
 
       {/* Main Two-Column Content */}
-      <main className="relative z-10 mx-auto min-h-[90vh] h-full flex w-full max-w-full flex-1 items-center px-4 py-6 sm:px-6 lg:px-10">
+      <main className="relative z-10 mx-auto min-h-[90vh] h-full flex w-full max-w-[1600px] flex-1 items-center px-4 py-6 sm:px-6 lg:px-10">
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}

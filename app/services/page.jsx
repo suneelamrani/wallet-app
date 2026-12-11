@@ -33,8 +33,8 @@ export default function ServicesPage() {
   };
 
   return (
-    <PageContainer backHref="/security-check" maxWidth="max-w-6xl" glow>
-      <div className="wallet-card rounded-2xl border border-[#292929] bg-[#151515] p-6 sm:p-10 space-y-8">
+    <PageContainer backHref="/security-check" maxWidth="max-w-[1600px]" glow>
+      <div className="p-6 sm:p-10 space-y-8">
         <div className="text-center space-y-2">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
             SELECT A{" "}
@@ -46,12 +46,9 @@ export default function ServicesPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
-          {WALLET_SERVICES.map((service, index) => (
-            <div
-              key={service.id}
-              className={index < 3 ? "lg:col-span-2" : "lg:col-span-3"}
-            >
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {WALLET_SERVICES.map((service) => (
+            <div key={service.id}>
               <ServiceCard
                 title={service.title}
                 description={service.description}

@@ -20,7 +20,7 @@ export default function RecoveryPage() {
   };
 
   return (
-    <PageContainer backHref="/security" maxWidth="max-w-6xl" glow>
+    <PageContainer backHref="/security" maxWidth="max-w-[1600px]" glow>
       <div className="wallet-card rounded-2xl p-6 sm:p-8 lg:p-10">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
           {/* Left Panel: Vault Illustration & Official Hardware Guidance matching 0BD205D8 / A8327EFE */}

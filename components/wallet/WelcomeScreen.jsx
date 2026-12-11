@@ -142,7 +142,7 @@ export default function WelcomeScreen() {
       />
 
       {/* Top Centered Header: Logo + 3-Segment Step Bar + Headline */}
-      <header className="relative z-20 mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-7 sm:pt-9 text-center">
+      <header className="relative z-20 mx-auto flex w-full max-w-[1600px] flex-col items-center px-4 pt-7 sm:pt-9 text-center">
         <Logo size="md" showTag={false} href="/" />
 
         {/* 3-segment progress bar matching reference screenshot */}
@@ -206,7 +206,7 @@ export default function WelcomeScreen() {
         </motion.button>
 
         <p className="mt-4 text-[11px] sm:text-xs leading-relaxed text-zinc-300/85 drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]">
-          By continuing, you agree to Wallet App&apos;s{" "}
+          By continuing, you agree to Ledger&apos;s{" "}
           <Link
             href="/protection"
             className="underline decoration-zinc-400/70 underline-offset-2 hover:text-white"
@@ -220,7 +220,7 @@ export default function WelcomeScreen() {
           >
             Privacy Policy
           </Link>
-          . Wallet App provides no financial advice. Swap and staking services
+          . Ledger provides no financial advice. Swap and staking services
           are simulated UI previews only.
         </p>
       </footer>

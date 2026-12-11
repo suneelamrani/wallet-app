@@ -19,7 +19,7 @@ export default function HelpCenterPage() {
   }, [query]);
 
   return (
-    <PageContainer backHref="/services" maxWidth="max-w-5xl" glow>
+    <PageContainer backHref="/services" maxWidth="max-w-[1600px]" glow>
       <div className="space-y-8">
         <div className="text-center space-y-4">
           <h1 className="wallet-heading text-2xl sm:text-4xl text-white">

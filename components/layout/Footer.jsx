@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="flex items-center gap-2 text-center sm:text-left">
           <ShieldAlert className="h-3.5 w-3.5 shrink-0 text-violet-400" />
           <span>
-            Wallet App UI Demonstration — Never enter real recovery phrases,
+            Ledger UI Demonstration — Never enter real recovery phrases,
             PINs, or private keys on any website.
           </span>
         </div>

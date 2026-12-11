@@ -7,7 +7,7 @@ const CHECKPOINT_STEPS = [
     number: 1,
     title: "Follow each security awareness step in order",
     description:
-      "Review how Wallet App structures hardware companion checks without ever accessing private key material.",
+      "Review how Ledger structures hardware companion checks without ever accessing private key material.",
   },
   {
     number: 2,

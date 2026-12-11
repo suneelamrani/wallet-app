@@ -32,8 +32,8 @@ export default function DiagnosticsPage() {
   };
 
   return (
-    <PageContainer backHref="/services" maxWidth="max-w-4xl" glow>
-      <div className="wallet-card rounded-2xl border border-[#292929] bg-[#151515] p-6 sm:p-10 space-y-7 text-center">
+    <PageContainer backHref="/services" maxWidth="max-w-[800px]" glow>
+      <div className="space-y-7 text-center">
         <div className="space-y-2.5">
           <h1 className="wallet-heading text-2xl sm:text-3xl text-white">
             RUN A DEVICE{" "}

@@ -20,7 +20,7 @@ export default function ResultsPage() {
   const method = diagnosticMethod || "wireless";
 
   return (
-    <PageContainer backHref="/diagnostics" maxWidth="max-w-3xl" glow>
+    <PageContainer backHref="/diagnostics" maxWidth="max-w-[800px]" glow>
       <div className="wallet-card rounded-2xl border border-[#292929] bg-[#151515] p-6 sm:p-10 text-center space-y-6">
         <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/35 bg-amber-500/10 px-3.5 py-1 text-[11px] font-medium text-amber-200">
           Simulated demonstration result — not a live hardware scan

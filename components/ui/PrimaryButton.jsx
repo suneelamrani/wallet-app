@@ -6,9 +6,9 @@ const VARIANT_CLASSES = {
   purple:
     "wallet-purple-btn text-white border border-violet-400/25 disabled:opacity-45 disabled:cursor-not-allowed",
   white:
-    "bg-white text-[#08070D] hover:bg-zinc-100 shadow-[0_6px_24px_rgba(255,255,255,0.18)] disabled:opacity-45 disabled:cursor-not-allowed",
+    "bg-white text-[#08070D] hover:bg-zinc-100 disabled:opacity-45 disabled:cursor-not-allowed",
   emerald:
-    "bg-[#10b981] hover:bg-[#059669] text-[#052e16] font-semibold shadow-[0_8px_24px_rgba(16,185,129,0.3)] disabled:opacity-45 disabled:cursor-not-allowed",
+    "bg-[#10b981] hover:bg-[#059669] text-[#052e16] font-semibold disabled:opacity-45 disabled:cursor-not-allowed",
   outline:
     "bg-[#171521]/90 hover:bg-[#1f1c2e] text-white border border-white/15 hover:border-violet-400/40 disabled:opacity-45 disabled:cursor-not-allowed",
 };
